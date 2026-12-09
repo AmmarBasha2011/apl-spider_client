@@ -1,20 +1,20 @@
 {
-  "name": "spider_client",
-  "package": "spider_client",
-  "version": "1.0.0",
-  "title": "مكتبة spider_client — مكتبة spider للغة APL للغة APL",
-  "description": "مكتبة spider للغة APL. كلمات عربية للغة APL تلف حزمة spider.",
-  "entry": "spider_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "spider_client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "spider_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-spider_client"
+ "name": "spider_client",
+ "package": "spider_client",
+ "version": "1.0.0",
+ "title": "مكتبة spider_client للغة APL",
+ "description": "مكتبة spider للغة APL. كلمات عربية للغة APL تلف حزمة spider.",
+ "entry": "spider_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "spider_client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "spider_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-spider_client"
 }
